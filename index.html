@@ -120,6 +120,10 @@
       </nav>
 
       <div class="sidebar-foot">
+        <button type="button" class="side-btn" id="sidebar-open-store-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+          <span class="nav-label">فتح واجهة المتجر</span>
+        </button>
         <button type="button" class="side-btn side-btn-logout" id="sidebar-logout-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
           <span class="nav-label">تسجيل الخروج</span>
@@ -138,6 +142,10 @@
         </div>
 
         <div class="topbar-actions">
+          <button type="button" id="topbar-open-store-btn" class="btn btn-outline btn-sm" aria-label="فتح المتجر في نافذة جديدة" title="فتح واجهة المتجر">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+            <span>المتجر</span>
+          </button>
           <button type="button" id="notif-bell-btn" class="btn-icon" aria-label="الإشعارات السريعة" aria-expanded="false" aria-controls="notif-popover">
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
             <span id="notif-bell-count" class="bell-badge tabular">0</span>
@@ -227,6 +235,7 @@
 
   <!-- Toast Stack -->
   <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
   <script src="supabase-config.js"></script>
   <script src="dashboard-service.js"></script>
   <script src="dashboard.js"></script>
