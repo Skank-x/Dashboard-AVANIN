@@ -1,0 +1,27 @@
+{
+  "name": "أفانين — لوحة تحكم المتجر",
+  "short_name": "إدارة أفانين",
+  "description": "لوحة إدارة متجر أفانين للوحات الكانفاس البدوية العصرية في مصر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6EE",
+  "theme_color": "#0F1E36",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/dyhlzplzb/image/upload/c_fill,w_192,h_192,f_png/v1796396983/IMG-20261130-WA0006_uoh2o3.jpg",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://res.cloudinary.com/dyhlzplzb/image/upload/c_fill,w_512,h_512,f_png/v1796396983/IMG-20261130-WA0006_uoh2o3.jpg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
